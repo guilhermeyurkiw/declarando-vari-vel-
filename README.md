@@ -1,1 +1,1 @@
-# declarando-vari-vel-
+# declarando-variavel
